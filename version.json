@@ -1,0 +1,7 @@
+{
+  "versionCode": 3,
+  "versionName": "3.0",
+  "apkUrl": "https://github.com/anujkolteofficial/HandCricket/releases/download/V3/YOUR_APK_FILENAME.apk",
+  "changelog": "Latest Handcricket release with bug fixes and improvements.",
+  "forceUpdate": false
+}
